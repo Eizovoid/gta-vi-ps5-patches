@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+    <TitleID>
+        <ID>PPSA38500</ID>
+    </TitleID>
+    <Metadata Title="Grand Theft Auto VI" Name="Close Game error fix" Note="Enable Close Game error fix if GTA VI plays normally but hangs on the PS menu’s Close Game command after loading story progress." Author="EizoVoid" PatchVer="2.1" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+        <PatchList>
+            <Line Type="byte" Address="0x069743b2" Value="0x01" />
+        </PatchList>
+    </Metadata>
+</Patch>
