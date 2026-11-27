@@ -4,16 +4,19 @@
   <code>PPSA38500</code> · <code>01.002.001</code> · PS5 and PS5 Pro
 </p>
 
-<p align="center">
-  <strong><a href="https://github.com/Eizovoid/gta-vi-ps5-patches/raw/refs/heads/main/xml_prospero/PPSA38500.xml?download=1">Download PPSA38500.xml</a></strong> ·
-  <a href="xml_prospero/PPSA38500.xml">View the XML</a>
-</p>
+Choose the file that contains the patches you want for **Grand Theft Auto VI**. Each download uses the filename `PPSA38500.xml` that PS Patch System expects.
 
-This collection adds 13 entries to PS Patch System for **Grand Theft Auto VI**. You can enable the Close Game fix on its own, combine it with visual or character mods, or choose an FPS preset for your console and display.
+## Downloads
+
+| Download | What’s inside |
+| --- | --- |
+| [All Patches](https://github.com/Eizovoid/gta-vi-ps5-patches/raw/refs/heads/main/All%20Patches/PPSA38500.xml?download=1) | All 14 entries, including the Close Game fix, seven ZiZc3 mods including first-person mode, and six HSgod FPS presets. |
+| [Close Game Hang Fix](https://github.com/Eizovoid/gta-vi-ps5-patches/raw/refs/heads/main/Close%20Game%20Hang%20Fix/PPSA38500.xml?download=1) | Just the fix for GTA hanging when you use **Close Game**. |
+| [HSgod FPS Unlocker v1.15](https://github.com/Eizovoid/gta-vi-ps5-patches/raw/refs/heads/main/HSgod%20FPS%20Unlocker%20v1.15/PPSA38500.xml?download=1) | Just the six FPS presets for PS5 and PS5 Pro. |
 
 ## Install
 
-1. Download `PPSA38500.xml` above. If you already have a customized file with that name, back it up before replacing it.
+1. Download **one** XML from the table above. Choose **All Patches** if you want to combine the fix, mods, and FPS presets. If you already have a customized file with that name, back it up before replacing it.
 2. Copy the file to `/data/user/patches/xml_prospero/PPSA38500.xml` on the PS5.
 3. With **PS Patch System** running, open its **PS5** tab, select **Grand Theft Auto VI**, and check the patches you want.
 4. Launch the game. If GTA VI was already open, close it and launch it again for the new selections to take effect.
@@ -24,12 +27,13 @@ Enable **Close Game error fix** if GTA VI plays normally but hangs on the PS men
 
 The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening it read-only lets the game finish the check without leaving a temporary write pending. In the console test, GTA loaded an existing manual save and closed normally from the controller. The manual save’s checksum matched before and after the test.
 
-## Visual and character mods
+## Camera, visual, and character mods
 
-All six patches in this section come from **ZiZc3’s VI-Patch** and are credited to ZiZc3 in the XML. [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
+All seven patches in this section come from **ZiZc3’s VI-Patch** and are credited to ZiZc3 in the XML. [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
 
 | Patch Manager entry | In-game effect |
 | --- | --- |
+| **First person** | While on foot, press **R3 + D-pad Right** to switch between first- and third-person views. |
 | **No Vignette** | Keeps the edges of the screen clear while aiming or driving at speed. |
 | **No depth of field** | Keeps background detail in focus by disabling depth-of-field blur. |
 | **Skip intro logos** | Goes directly to the loading sequence at startup. |
@@ -57,6 +61,6 @@ Choose **one** preset for each launch. PS Patch System applies the selected sett
 ## Credits
 
 - **Eizovoid** maintains this collection and tested the Close Game fix on PS5.
-- **Visual, weather, and character mods** by [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
+- **Camera, visual, weather, and character mods** by [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
 - **FPS unlocker and graphics presets** by [@HSgod](https://github.com/HSgod) · [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6)
 - **illusionyy** developed the patch manager that loads this collection. [PS Patch System](https://github.com/illusionyy/ps-patch-system)
