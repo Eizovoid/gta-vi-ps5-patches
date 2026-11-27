@@ -26,7 +26,7 @@ The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening i
 
 ## Visual and character mods
 
-All six patches in this section come from **ZiZc3’s VI-Patch** and are credited to ZiZc3 in the XML. [Original VI-Patch collection](https://github.com/ZiZc3/VI-Patch)
+All six patches in this section come from **ZiZc3’s VI-Patch** and are credited to ZiZc3 in the XML. [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
 
 | Patch Manager entry | In-game effect |
 | --- | --- |
@@ -39,7 +39,7 @@ All six patches in this section come from **ZiZc3’s VI-Patch** and are credite
 
 ## HSgod v1.15 FPS presets
 
-These six presets are XML conversions of **HSgod’s GTA VI FPS Unlocker v1.15**. HSgod wrote the original graphics patches. [Original FPS Unlocker project](https://github.com/HSgod/ps5-fpsunlocker-gta6)
+These six presets are XML conversions of **HSgod’s GTA VI FPS Unlocker v1.15**. HSgod wrote the original graphics patches. [@HSgod](https://github.com/HSgod) · [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6)
 
 Choose **one** preset for each launch. PS Patch System applies the selected settings at startup, so you can leave the standalone FPS unlocker ELF unloaded. The FPS values are targets. Actual frame rate varies with the scene.
 
@@ -57,6 +57,6 @@ Choose **one** preset for each launch. PS Patch System applies the selected sett
 ## Credits
 
 - **Eizovoid** maintains this collection and tested the Close Game fix on PS5.
-- **ZiZc3** created the visual, weather, and character mods included here. [VI-Patch](https://github.com/ZiZc3/VI-Patch)
-- **HSgod** developed the FPS unlocker used for the six XML presets. [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6)
+- **Visual, weather, and character mods** by [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
+- **FPS unlocker and graphics presets** by [@HSgod](https://github.com/HSgod) · [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6)
 - **illusionyy** developed the patch manager that loads this collection. [PS Patch System](https://github.com/illusionyy/ps-patch-system)
