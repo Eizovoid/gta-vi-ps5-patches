@@ -37,7 +37,7 @@ All seven patches in this section come from **ZiZc3’s VI-Patch** and are credi
 | **No Vignette** | Keeps the edges of the screen clear while aiming or driving at speed. |
 | **No depth of field** | Keeps background detail in focus by disabling depth-of-field blur. |
 | **Skip intro logos** | Goes directly to the loading sequence at startup. |
-| **Weather fix** | Restores weather variation when the game gets stuck on clear skies. |
+| **Weather fix** | This brings back rain, storms, hurricanes, fog and the four seasons when the game gets stuck on clear skies. |
 | **No clothing** | Hold **D-pad Down**, then press **R3** to toggle clothing for Jason or Lucia. Repeat to switch back. |
 | **Mandy replaces Lucia** | Changes Lucia’s character model and outfit to Mandy’s. Use a new game for this mod, as recommended in ZiZc3’s README. |
 
