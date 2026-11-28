@@ -4,19 +4,19 @@
   <code>PPSA38500</code> · <code>01.002.001</code> · PS5 and PS5 Pro
 </p>
 
-Choose the file that contains the patches you want for **Grand Theft Auto VI**. Each download uses the filename `PPSA38500.xml` that PS Patch System expects.
+Choose one download for **Grand Theft Auto VI**. Each ZIP contains a single file named `PPSA38500.xml`, ready to copy to your PS5.
 
 ## Downloads
 
 | Download | What’s inside |
 | --- | --- |
-| [All Patches](https://github.com/Eizovoid/gta-vi-ps5-patches/raw/refs/heads/main/All%20Patches/PPSA38500.xml?download=1) | All 14 entries, including the Close Game fix, seven ZiZc3 mods including first-person mode, and six HSgod FPS presets. |
-| [Close Game Hang Fix](https://github.com/Eizovoid/gta-vi-ps5-patches/raw/refs/heads/main/Close%20Game%20Hang%20Fix/PPSA38500.xml?download=1) | Just the fix for GTA hanging when you use **Close Game**. |
-| [HSgod FPS Unlocker v1.15](https://github.com/Eizovoid/gta-vi-ps5-patches/raw/refs/heads/main/HSgod%20FPS%20Unlocker%20v1.15/PPSA38500.xml?download=1) | Just the six FPS presets for PS5 and PS5 Pro. |
+| [All Patches (.zip)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/latest/download/GTA-VI-All-Patches.zip) | All 14 entries, including the Close Game fix, seven ZiZc3 mods including first-person mode, and six HSgod FPS presets. |
+| [Close Game Hang Fix (.zip)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/latest/download/GTA-VI-Close-Game-Hang-Fix.zip) | Just the fix for GTA hanging when you use **Close Game**. |
+| [HSgod FPS Unlocker v1.15 (.zip)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/latest/download/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) | Just the six FPS presets for PS5 and PS5 Pro. |
 
 ## Install
 
-1. Download **one** XML from the table above. Choose **All Patches** if you want to combine the fix, mods, and FPS presets. If you already have a customized file with that name, back it up before replacing it.
+1. Download **one** ZIP from the table above and extract `PPSA38500.xml`. Choose **All Patches** if you want to combine the fix, mods, and FPS presets. If you already have a customized file with that name, back it up before replacing it.
 2. Copy the file to `/data/user/patches/xml_prospero/PPSA38500.xml` on the PS5.
 3. With **PS Patch System** running, open its **PS5** tab, select **Grand Theft Auto VI**, and check the patches you want.
 4. Launch the game. If GTA VI was already open, close it and launch it again for the new selections to take effect.
