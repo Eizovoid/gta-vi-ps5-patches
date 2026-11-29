@@ -162,4 +162,9 @@
       <Line Type="bytes" Address="0x06f8e3af" Value="488B038B3881FF0DA1AE2774086A015EE8AC1647FB4C89F7EBA990" />
     </PatchList>
   </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Uncensored" Note="For Australia/New Zealand copies: uses the normal uncut version of the game, including the content the AU/NZ version removes. Story mode only. The restored items have no inventory icon."  PatchVer="1.15" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x0887b8a4" Value="400fb6cf80cd1090" />
+    </PatchList>
+  </Metadata>
 </Patch>
