@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <TitleID>
+    <ID>PPSA38500</ID>
+  </TitleID>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.15 | PS5 | 60 FPS | Balanced" Note="Choose one HSgod preset. 60 FPS target; 50% internal scale; 60 Hz; stock output." Author="HSgod (graphics); local XML conversion" PatchVer="1.15" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373e51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ecd" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0afab49c" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0afab4a0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066eadc0" Value="B80000003F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066e6bc5" Value="B80000003FC5F96EC0EB37" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.15 | PS5 | 40 FPS | 120 Hz display" Note="Choose one HSgod preset. 40 FPS target; 55% internal scale; 120 Hz; stock output. Requires an active 120 Hz output signal." Author="HSgod (graphics); local XML conversion" PatchVer="1.15" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373e51" Value="B82800000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="B8280000006690" />
+      <Line Type="bytes" Address="0x04373ecd" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0afab49c" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0afab4a0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066eadc0" Value="B8CDCC0C3F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066e6bc5" Value="B8CDCC0C3FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x048a326e" Value="78" />
+      <Line Type="bytes" Address="0x048a3288" Value="79" />
+      <Line Type="bytes" Address="0x0891c81e" Value="78" />
+      <Line Type="bytes" Address="0x0891c838" Value="79" />
+      <Line Type="bytes" Address="0x0892228c" Value="78" />
+      <Line Type="bytes" Address="0x089222a7" Value="79" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.15 | PS5 | 60 FPS | 1440p monitor" Note="Choose one HSgod preset. 60 FPS target; stock internal scale; 60 Hz; 1440p output." Author="HSgod (graphics); local XML conversion" PatchVer="1.15" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373e51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ecd" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0afab49c" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0afab4a0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x04373db4" Value="B8000A000090" />
+      <Line Type="bytes" Address="0x04373dc9" Value="B8A005000090" />
+      <Line Type="bytes" Address="0x04373dd7" Value="B9A005000090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.15 | PS5 Pro | 60 FPS | Balanced" Note="Choose one HSgod preset. 60 FPS target; 55% internal scale; 60 Hz; stock output." Author="HSgod (graphics); local XML conversion" PatchVer="1.15" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373e51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ecd" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0afab49c" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0afab4a0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066eadc0" Value="B8CDCC0C3F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066e6bc5" Value="B8CDCC0C3FC5F96EC0EB37" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.15 | PS5 Pro | 40 FPS | 120 Hz display" Note="Choose one HSgod preset. 40 FPS target; 60% internal scale; 120 Hz; stock output. Requires an active 120 Hz output signal." Author="HSgod (graphics); local XML conversion" PatchVer="1.15" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373e51" Value="B82800000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="B8280000006690" />
+      <Line Type="bytes" Address="0x04373ecd" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0afab49c" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0afab4a0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066eadc0" Value="B89A99193F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066e6bc5" Value="B89A99193FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x048a326e" Value="78" />
+      <Line Type="bytes" Address="0x048a3288" Value="79" />
+      <Line Type="bytes" Address="0x0891c81e" Value="78" />
+      <Line Type="bytes" Address="0x0891c838" Value="79" />
+      <Line Type="bytes" Address="0x0892228c" Value="78" />
+      <Line Type="bytes" Address="0x089222a7" Value="79" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.15 | PS5 Pro | 60 FPS | Performance, half-res RT" Note="Choose one HSgod preset. 60 FPS target; 50% internal scale; 60 Hz; stock output. Experimental half-resolution reflections for PS5 Pro." Author="HSgod (graphics); local XML conversion" PatchVer="1.15" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373e51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ecd" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0afab49c" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0afab4a0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066eadc0" Value="B80000003F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066e6bc5" Value="B80000003FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x06726444" Value="31C990" />
+    </PatchList>
+  </Metadata>
+</Patch>
