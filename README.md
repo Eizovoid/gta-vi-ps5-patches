@@ -36,21 +36,28 @@ Enable **Close Game error fix** if GTA VI plays normally but hangs on the PS men
 
 The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening it read-only lets the game finish the check without leaving a temporary write pending. In the console test, GTA loaded an existing manual save and closed normally from the controller. The manual save’s checksum matched before and after the test.
 
-## Camera, visual, and character mods
+## All Patches collection
 
-The XML credits **ZiZc3** for the camera, character and visual mods, with **HSgod** also credited for 1080p. [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
+Both **All Patches** ZIPs include **Mission AutoSaves with Cheats v0.3**. The `01.002.002` ZIP contains 17 Patch Manager entries. The `01.002.001` ZIP contains the same 17 plus **Close Game error fix** and **Weather fix**. [Download the ZIP for your version](#downloads).
 
-| Patch Manager entry | In-game effect |
-| --- | --- |
-| **First person** | While on foot, press **R3 + D-pad Right** to switch between first- and third-person views. |
-| **No Vignette** | Keeps the edges of the screen clear while aiming or driving at speed. |
-| **No depth of field** | Keeps background detail in focus by disabling depth-of-field blur. |
-| **Skip intro logos** | Goes directly to the loading sequence at startup. |
-| **No lens flare** | Removes lens flares from the sun and lights. |
-| **1080p** | Renders the game at 1080p instead of 1440p. |
-| **Weather fix** (01.002.001 only) | Brings back rain, storms, hurricanes, fog and the four seasons when the game gets stuck on clear skies. |
-| **No clothing** | Hold **D-pad Down**, then press **R3** to toggle clothing for Jason or Lucia. Repeat to switch back. |
-| **Mandy replaces Lucia** | Changes Lucia’s character model and outfit to Mandy’s. Use a new game for this mod, as recommended in ZiZc3’s README. |
+| Patch | In-game effect | Author |
+| --- | --- | --- |
+| **Mission AutoSaves with Cheats v0.3** | Lets GTA VI autosave mission progress after you enter a built-in cheat. [Patch Manager entry and test results](#mission-autosaves-with-cheats) | EizoVoid |
+| **Close Game error fix** (01.002.001 only) | Fixes the hang when closing GTA VI from the PS menu after loading story progress. | EizoVoid |
+| **First person** | While on foot, press **R3 + D-pad Right** to switch between first- and third-person views. | ZiZc3 |
+| **No Vignette** | Keeps the edges of the screen clear while aiming or driving at speed. | ZiZc3 |
+| **No depth of field** | Keeps background detail in focus by disabling depth-of-field blur. | ZiZc3 |
+| **Skip intro logos** | Goes directly to the loading sequence at startup. | ZiZc3 |
+| **No lens flare** | Removes lens flares from the sun and lights. | ZiZc3 |
+| **1080p** | Renders the game at 1080p instead of 1440p. | ZiZc3, HSgod |
+| **Weather fix** (01.002.001 only) | Brings back rain, storms, hurricanes, fog and the four seasons when the game gets stuck on clear skies. | idarius, ZiZc3 |
+| **No clothing** | Hold **D-pad Down**, then press **R3** to toggle clothing for Jason or Lucia. Repeat to switch back. | ZiZc3 |
+| **Mandy replaces Lucia** | Changes Lucia’s character model and outfit to Mandy’s. Use a new game for this mod, as recommended in ZiZc3’s README. | ZiZc3 |
+| **40 FPS** | Targets 40 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | ZiZc3, Criminal, HSgod |
+| **60 FPS** | Targets 60 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | Criminal |
+| **HSgod v1.15 FPS presets** (6 entries) | Choose from three presets for PS5 / Slim and three for PS5 Pro. [Compare all six presets](#hsgod-v115-fps-presets) | HSgod (graphics), local XML conversion |
+
+The camera, character and visual mods come from [@ZiZc3’s VI-Patch](https://github.com/ZiZc3/VI-Patch). The six XML presets are based on [@HSgod’s GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6).
 
 ## 40 FPS and 60 FPS
 
