@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA38500</ID>
+  </TitleID>
+  <Metadata Title="Grand Theft Auto VI" Name="Keep cheatsactive off when entering cheat codes. lets u AutoSave mission" Note="Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot." Author="EizoVoid" PatchVer="0.3" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x06f8e34f" Value="488B038B3831C081FF0DA1AE2774086A015EE88AC2300089C1488B43084889084C89F7" />
+      <Line Type="bytes" Address="0x06f8e3af" Value="488B038B3881FF0DA1AE2774086A015EE8AC1647FB4C89F7EBA990" />
+    </PatchList>
+  </Metadata>
+</Patch>

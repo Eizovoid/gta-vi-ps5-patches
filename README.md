@@ -8,12 +8,12 @@ Choose **one ZIP for your installed GTA VI game version**. Extract the file name
 
 ## Downloads
 
-| GTA VI version | All patches | Close Game Hang Fix | HSgod FPS presets |
-| --- | --- | --- | --- |
-| **01.002.002** | [16 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.1.0/GTA-VI-01.002.002-All-Patches.zip) | — | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.1.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.15.zip) |
-| **01.002.001** | [18 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.1.0/GTA-VI-All-Patches.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.1.0/GTA-VI-Close-Game-Hang-Fix.zip) | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.1.0/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) |
+| GTA VI version | All patches | Mission AutoSaves with Cheats | Close Game Hang Fix | HSgod FPS presets |
+| --- | --- | --- | --- | --- |
+| **01.002.002** | [17 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.002-All-Patches.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.15.zip) |
+| **01.002.001** | [19 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-All-Patches.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-Close-Game-Hang-Fix.zip) | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) |
 
-The **Close Game** and **Weather fix** entries are available for **01.002.001** only. The 01.002.002 XML uses the same patch addresses and values as the corresponding 01.002.001 entries. Its XML structure passed validation. In-game behavior on 01.002.002 has not been independently verified.
+The **Close Game** and **Weather fix** entries are available for **01.002.001** only. The existing camera, visual and FPS entries shared by both builds use the same addresses and values. Their 01.002.002 XML passed structural validation. In-game results for those entries remain unverified.
 
 ## Install
 
@@ -21,6 +21,14 @@ The **Close Game** and **Weather fix** entries are available for **01.002.001** 
 2. Copy the file to `/data/user/patches/xml_prospero/PPSA38500.xml` on the PS5.
 3. With **PS Patch System** running, open its **PS5** tab, select **Grand Theft Auto VI**, and check the patches you want.
 4. Launch the game. If GTA VI was already open, close it and launch it again for the new selections to take effect.
+
+## Mission AutoSaves with Cheats
+
+Use this patch if you want GTA VI to autosave story progress after you enter a controller cheat. Install the standalone XML for your game version or enable the entry in **All patches**. In Patch Manager, look for **Keep cheatsactive off when entering cheat codes. lets u AutoSave mission**. The usual cheat warning can still appear.
+
+On **01.002.002**, we activated the money cheat, completed *Gear Up*, and loaded the new **(Autosave)** slot. The mission stayed complete. On **01.002.001**, the two target routines match the tested build byte for byte. Gameplay verification for that version is pending.
+
+To unlock all 61 controller cheat codes early on a selected story save, use [GTA VI 61 CheatCodes Unlocker](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker).
 
 ## Close Game error fix · 01.002.001 only
 
@@ -67,7 +75,7 @@ Choose **one** preset for each launch. PS Patch System applies the selected sett
 
 ## Credits
 
-- **Eizovoid** maintains this collection and tested the Close Game fix on PS5.
+- **EizoVoid** maintains this collection and created Mission AutoSaves with Cheats and the Close Game fix. [GitHub](https://github.com/Eizovoid)
 - **Camera, visual, weather, and character mods** by [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
 - **Standalone frame-rate entries** are credited to Criminal (60 FPS) and ZiZc3, Criminal and HSgod (40 FPS).
 - **FPS unlocker and graphics presets** by [@HSgod](https://github.com/HSgod) · [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6)
