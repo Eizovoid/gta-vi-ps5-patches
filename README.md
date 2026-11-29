@@ -42,7 +42,7 @@ Both **All Patches** ZIPs include **Mission AutoSaves with Cheats v0.3**. The `0
 
 | Patch | In-game effect | Author |
 | --- | --- | --- |
-| **Mission AutoSaves with Cheats v0.3** | Lets GTA VI autosave mission progress after you enter a built-in cheat. [Patch Manager entry and test results](#mission-autosaves-with-cheats) | EizoVoid |
+| **Mission AutoSaves with CheatCodes Enabled** | Lets GTA VI autosave mission progress after you enter a built-in cheat. [Patch Manager entry and test results](#mission-autosaves-with-cheats) | EizoVoid |
 | **Close Game error fix** (01.002.001 only) | Fixes the hang when closing GTA VI from the PS menu after loading story progress. | EizoVoid |
 | **First person** | While on foot, press **R3 + D-pad Right** to switch between first- and third-person views. | ZiZc3 |
 | **No Vignette** | Keeps the edges of the screen clear while aiming or driving at speed. | ZiZc3 |
