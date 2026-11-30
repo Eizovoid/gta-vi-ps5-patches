@@ -11,9 +11,9 @@ Choose **one ZIP for your installed GTA VI game version**. Extract the file name
 | GTA VI version | All patches | In-game FPS counter | Mission AutoSaves with Cheats | Close Game Hang Fix | HSgod FPS presets |
 | --- | --- | --- | --- | --- | --- |
 | **01.002.002** | [18 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.15.zip) |
-| **01.002.001** | [20 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-Close-Game-Hang-Fix.zip) | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) |
+| **01.002.001** | [21 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.1/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-Close-Game-Hang-Fix.zip) | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) |
 
-The **Close Game** and **Weather fix** entries are available for **01.002.001** only. The existing camera, visual and FPS entries shared by both builds use the same addresses and values. Their 01.002.002 XML passed structural validation. In-game results for those entries remain unverified.
+The **Close Game**, **Weather fix**, and **Uncensored** entries are available for **01.002.001** only. The existing camera, visual and FPS entries shared by both builds use the same addresses and values. Their 01.002.002 XML passed structural validation. In-game results for those entries remain unverified.
 
 ## Install
 
@@ -44,7 +44,7 @@ The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening i
 
 ## All Patches collection
 
-Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with Cheats v0.3**. The 18 entries for **01.002.002** appear in the same order on **01.002.001**, which adds the Close Game and Weather fixes for a total of 20. [Download the ZIP for your version](#downloads).
+Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with Cheats v0.3**. The 18 entries for **01.002.002** appear in the same order on **01.002.001**, which adds the Close Game and Weather fixes and the Uncensored patch for a total of 21. [Download the ZIP for your version](#downloads).
 
 | Patch | In-game effect | Author |
 | --- | --- | --- |
@@ -58,6 +58,7 @@ Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with
 | **Weather fix** (01.002.001 only) | Brings back rain, storms, hurricanes, fog and the four seasons when the game gets stuck on clear skies. | idarius, ZiZc3 |
 | **No clothing** | Hold **D-pad Down**, then press **R3** to toggle clothing for Jason or Lucia. Repeat to switch back. | ZiZc3 |
 | **Mandy replaces Lucia** | Changes Lucia’s character model and outfit to Mandy’s. Use a new game for this mod, as recommended in ZiZc3’s README. | ZiZc3 |
+| **Uncensored** (01.002.001 only) | Restores cut story-mode content on Australian and New Zealand copies. Restored items have no inventory icons. | [ZiZc3](https://github.com/ZiZc3/VI-Patch) |
 | **No lens flare** | Removes lens flares from the sun and lights. | ZiZc3 |
 | **1080p** | Renders the game at 1080p instead of 1440p. | ZiZc3, HSgod |
 | **60 FPS** | Targets 60 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | Criminal |
