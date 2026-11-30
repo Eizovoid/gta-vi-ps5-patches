@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA38500</ID>
+  </TitleID>
+  <Metadata Title="Grand Theft Auto VI" Name="In-game FPS counter (CPU and GPU in ms)" Note="Compact Native GTA VI HUD. FPS uses game frame intervals in per sec. CPU uses the game’s CPU-side frame-work timing in FPS-equivalent units in ms. GPU shows the original GPU timing estimate in ms." Author="EizoVoid" PatchVer="0.7" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x01B51EB0" Value="C5FA5A05DCF2030DEB339090" />
+      <Line Type="bytes" Address="0x01B51EBC" Value="C5FB1045A049BC252E3166000000004C8965A04C8D65A0E9AF000000" />
+      <Line Type="bytes" Address="0x01B51EF2" Value="488B0DAF51F60C4885C97434C5FA105118C5E057DBC5F82ED37625EB0E9090909090909090909090909090" />
+      <Line Type="bytes" Address="0x01B51F25" Value="90909090" />
+      <Line Type="bytes" Address="0x01B51F4D" Value="90909090" />
+      <Line Type="bytes" Address="0x01B51F82" Value="E935FFFFFF" />
+      <Line Type="bytes" Address="0x0B3AD140" Value="0101" />
+    </PatchList>
+  </Metadata>
+</Patch>
