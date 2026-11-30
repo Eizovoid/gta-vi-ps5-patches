@@ -8,10 +8,10 @@ Choose **one ZIP for your installed GTA VI game version**. Extract the file name
 
 ## Downloads
 
-| GTA VI version | All patches | Mission AutoSaves with Cheats | Close Game Hang Fix | HSgod FPS presets |
-| --- | --- | --- | --- | --- |
-| **01.002.002** | [17 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.002-All-Patches.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.15.zip) |
-| **01.002.001** | [19 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-All-Patches.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-Close-Game-Hang-Fix.zip) | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.2.0/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) |
+| GTA VI version | All patches | In-game FPS counter | Mission AutoSaves with Cheats | Close Game Hang Fix | HSgod FPS presets |
+| --- | --- | --- | --- | --- | --- |
+| **01.002.002** | [18 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.15.zip) |
+| **01.002.001** | [20 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-Close-Game-Hang-Fix.zip) | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) |
 
 The **Close Game** and **Weather fix** entries are available for **01.002.001** only. The existing camera, visual and FPS entries shared by both builds use the same addresses and values. Their 01.002.002 XML passed structural validation. In-game results for those entries remain unverified.
 
@@ -21,6 +21,12 @@ The **Close Game** and **Weather fix** entries are available for **01.002.001** 
 2. Copy the file to `/data/user/patches/xml_prospero/PPSA38500.xml` on the PS5.
 3. With **PS Patch System** running, open its **PS5** tab, select **Grand Theft Auto VI**, and check the patches you want.
 4. Launch the game. If GTA VI was already open, close it and launch it again for the new selections to take effect.
+
+## In-game FPS counter
+
+The compact counter appears at the bottom of the GTA VI screen. **FPS** shows the game’s frame-update rate. **CPU** and **GPU** show frame times in milliseconds. The counter can run alongside a frame-rate preset.
+
+The HUD was tested on **01.002.002**. All seven patch locations and the HUD update routine match in **01.002.001**. An in-game test of the counter on that version is pending.
 
 ## Mission AutoSaves with Cheats
 
@@ -38,23 +44,24 @@ The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening i
 
 ## All Patches collection
 
-Both **All Patches** ZIPs include **Mission AutoSaves with Cheats v0.3**. The `01.002.002` ZIP contains 17 Patch Manager entries. The `01.002.001` ZIP contains the same 17 plus **Close Game error fix** and **Weather fix**. [Download the ZIP for your version](#downloads).
+Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with Cheats v0.3**. The 18 entries for **01.002.002** appear in the same order on **01.002.001**, which adds the Close Game and Weather fixes for a total of 20. [Download the ZIP for your version](#downloads).
 
 | Patch | In-game effect | Author |
 | --- | --- | --- |
+| **In-game FPS counter (CPU and GPU in ms)** | Displays FPS and CPU/GPU frame times at the bottom of the screen. [Counter details](#in-game-fps-counter) | EizoVoid |
 | **Mission AutoSaves with CheatCodes Enabled** | Lets GTA VI autosave mission progress after you enter a built-in cheat. [Patch Manager entry and test results](#mission-autosaves-with-cheats) | EizoVoid |
 | **Close Game error fix** (01.002.001 only) | Fixes the hang when closing GTA VI from the PS menu after loading story progress. | EizoVoid |
 | **First person** | While on foot, press **R3 + D-pad Right** to switch between first- and third-person views. | ZiZc3 |
 | **No Vignette** | Keeps the edges of the screen clear while aiming or driving at speed. | ZiZc3 |
 | **No depth of field** | Keeps background detail in focus by disabling depth-of-field blur. | ZiZc3 |
 | **Skip intro logos** | Goes directly to the loading sequence at startup. | ZiZc3 |
-| **No lens flare** | Removes lens flares from the sun and lights. | ZiZc3 |
-| **1080p** | Renders the game at 1080p instead of 1440p. | ZiZc3, HSgod |
 | **Weather fix** (01.002.001 only) | Brings back rain, storms, hurricanes, fog and the four seasons when the game gets stuck on clear skies. | idarius, ZiZc3 |
 | **No clothing** | Hold **D-pad Down**, then press **R3** to toggle clothing for Jason or Lucia. Repeat to switch back. | ZiZc3 |
 | **Mandy replaces Lucia** | Changes Lucia’s character model and outfit to Mandy’s. Use a new game for this mod, as recommended in ZiZc3’s README. | ZiZc3 |
-| **40 FPS** | Targets 40 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | ZiZc3, Criminal, HSgod |
+| **No lens flare** | Removes lens flares from the sun and lights. | ZiZc3 |
+| **1080p** | Renders the game at 1080p instead of 1440p. | ZiZc3, HSgod |
 | **60 FPS** | Targets 60 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | Criminal |
+| **40 FPS** | Targets 40 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | ZiZc3, Criminal, HSgod |
 | **HSgod v1.15 FPS presets** (6 entries) | Choose from three presets for PS5 / Slim and three for PS5 Pro. [Compare all six presets](#hsgod-v115-fps-presets) | HSgod (graphics), local XML conversion |
 
 The camera, character and visual mods come from [@ZiZc3’s VI-Patch](https://github.com/ZiZc3/VI-Patch). The six XML presets are based on [@HSgod’s GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6).
@@ -82,7 +89,7 @@ Choose **one** preset for each launch. PS Patch System applies the selected sett
 
 ## Credits
 
-- **EizoVoid** maintains this collection and created Mission AutoSaves with Cheats and the Close Game fix. [GitHub](https://github.com/Eizovoid)
+- **EizoVoid** maintains this collection and created the in-game FPS counter patch, Mission AutoSaves with Cheats and the Close Game fix. [GitHub](https://github.com/Eizovoid)
 - **Camera, visual, weather, and character mods** by [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
 - **Standalone frame-rate entries** are credited to Criminal (60 FPS) and ZiZc3, Criminal and HSgod (40 FPS).
 - **FPS unlocker and graphics presets** by [@HSgod](https://github.com/HSgod) · [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6)

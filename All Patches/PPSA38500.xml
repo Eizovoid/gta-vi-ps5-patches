@@ -3,6 +3,23 @@
   <TitleID>
     <ID>PPSA38500</ID>
   </TitleID>
+  <Metadata Title="Grand Theft Auto VI" Name="In-game FPS counter (CPU and GPU in ms)" Note="Compact Native GTA VI HUD. FPS uses game frame intervals in per sec. CPU uses the game’s CPU-side frame-work timing in FPS-equivalent units in ms. GPU shows the original GPU timing estimate in ms." Author="EizoVoid" PatchVer="0.7" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x01B51EB0" Value="C5FA5A05DCF2030DEB339090" />
+      <Line Type="bytes" Address="0x01B51EBC" Value="C5FB1045A049BC252E3166000000004C8965A04C8D65A0E9AF000000" />
+      <Line Type="bytes" Address="0x01B51EF2" Value="488B0DAF51F60C4885C97434C5FA105118C5E057DBC5F82ED37625EB0E9090909090909090909090909090" />
+      <Line Type="bytes" Address="0x01B51F25" Value="90909090" />
+      <Line Type="bytes" Address="0x01B51F4D" Value="90909090" />
+      <Line Type="bytes" Address="0x01B51F82" Value="E935FFFFFF" />
+      <Line Type="bytes" Address="0x0B3AD140" Value="0101" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Keep cheatsactive off when entering cheat codes. lets u AutoSave mission" Note="Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot." Author="EizoVoid" PatchVer="0.3" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x06f8e34f" Value="488B038B3831C081FF0DA1AE2774086A015EE88AC2300089C1488B43084889084C89F7" />
+      <Line Type="bytes" Address="0x06f8e3af" Value="488B038B3881FF0DA1AE2774086A015EE8AC1647FB4C89F7EBA990" />
+    </PatchList>
+  </Metadata>
   <Metadata Title="Grand Theft Auto VI" Name="Close Game error fix" Note="Enable Close Game error fix if GTA VI plays normally but hangs on the PS menu’s Close Game command after loading story progress." Author="EizoVoid" PatchVer="2.1" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
       <PatchList>
           <Line Type="byte" Address="0x069743b2" Value="0x01" />
@@ -165,12 +182,6 @@
       <Line Type="bytes" Address="0x066eadc0" Value="B80000003F898790000000898794000000C3" />
       <Line Type="bytes" Address="0x066e6bc5" Value="B80000003FC5F96EC0EB37" />
       <Line Type="bytes" Address="0x06726444" Value="31C990" />
-    </PatchList>
-  </Metadata>
-  <Metadata Title="Grand Theft Auto VI" Name="Keep cheatsactive off when entering cheat codes. lets u AutoSave mission" Note="Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot." Author="EizoVoid" PatchVer="0.3" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
-    <PatchList>
-      <Line Type="bytes" Address="0x06f8e34f" Value="488B038B3831C081FF0DA1AE2774086A015EE88AC2300089C1488B43084889084C89F7" />
-      <Line Type="bytes" Address="0x06f8e3af" Value="488B038B3881FF0DA1AE2774086A015EE8AC1647FB4C89F7EBA990" />
     </PatchList>
   </Metadata>
 </Patch>
