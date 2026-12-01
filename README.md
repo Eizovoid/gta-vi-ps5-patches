@@ -10,8 +10,8 @@ Choose **one ZIP for your installed GTA VI game version**. Extract the file name
 
 | GTA VI version | All patches | In-game FPS counter | Mission AutoSaves with Cheats | Close Game Hang Fix | HSgod FPS presets |
 | --- | --- | --- | --- | --- | --- |
-| **01.002.002** | [32 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.21.zip) |
-| **01.002.001** | [34 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-Close-Game-Hang-Fix.zip) | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-HSgod-FPS-Unlocker-v1.21.zip) |
+| **01.002.002** | [32 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.21.zip) |
+| **01.002.001** | [34 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-Close-Game-Hang-Fix.zip) | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.1/GTA-VI-HSgod-FPS-Unlocker-v1.21.zip) |
 
 The standalone **Close Game error fix** and the **Weather fix** entry are available for **01.002.001** only. Both versions include ZiZc3’s **Uncensored** patch for Australian and New Zealand story-mode copies. The original instructions and surrounding bytes match on **01.002.002**. Its in-game effect on that version is unverified.
 
@@ -24,9 +24,11 @@ The standalone **Close Game error fix** and the **Weather fix** entry are availa
 
 ## In-game FPS counter
 
-The compact counter appears at the bottom of the GTA VI screen. **FPS** shows the game’s frame-update rate. **CPU** and **GPU** show frame times in milliseconds. The counter can run alongside a frame-rate preset.
+The compact counter starts visible at the bottom of the screen. **Hold R1 and click R3** (press the right stick) to hide FPS, CPU and GPU together. Release R3 and click it again while holding R1 to show the panel. You can toggle it throughout gameplay.
 
-The HUD was tested on **01.002.002**. All seven patch locations and the HUD update routine match in **01.002.001**. An in-game test of the counter on that version is pending.
+**FPS** shows the game’s frame-update rate. **CPU** and **GPU** show frame times in milliseconds. Enable one counter entry in Patch Manager and relaunch GTA VI once after switching from an older counter. The counter can run alongside one FPS preset.
+
+The R1 + R3 counter was tested in gameplay on **01.002.002**. The controller mapping and HUD routines match on **01.002.001**. In-game testing on that version is pending.
 
 ## Mission AutoSaves with Cheats
 
@@ -44,11 +46,11 @@ The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening i
 
 ## All Patches collection
 
-Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with Cheats v0.3**. The 32 entries for **01.002.002** appear in the same order on **01.002.001**, which adds the standalone Close Game error fix and Weather fix for a total of 34. [Download the ZIP for your version](#downloads).
+Both bundles open with **In-game FPS counter v0.9** and **Mission AutoSaves with Cheats v0.3**. The 32 entries for **01.002.002** appear in the same order on **01.002.001**, which adds the standalone Close Game error fix and Weather fix for a total of 34. [Download the ZIP for your version](#downloads).
 
 | Patch | In-game effect | Author |
 | --- | --- | --- |
-| **In-game FPS counter (CPU and GPU in ms)** | Displays FPS and CPU/GPU frame times at the bottom of the screen. [Counter details](#in-game-fps-counter) | EizoVoid |
+| **In-game FPS counter (R1 + R3 to show or hide)** | Hold **R1** and click **R3** to show or hide the frame rate and CPU/GPU frame times. [Counter details](#in-game-fps-counter) | EizoVoid |
 | **Mission AutoSaves with CheatCodes Enabled** | Lets GTA VI autosave mission progress after you enter a built-in cheat. [Patch Manager entry and test results](#mission-autosaves-with-cheats) | EizoVoid |
 | **Close Game error fix** (01.002.001 only) | Fixes the hang when closing GTA VI from the PS menu after loading story progress. | EizoVoid |
 | **First person** | While on foot, press **R3 + D-pad Right** to switch between first- and third-person views. | ZiZc3 |
