@@ -10,10 +10,10 @@ Choose **one ZIP for your installed GTA VI game version**. Extract the file name
 
 | GTA VI version | All patches | In-game FPS counter | Mission AutoSaves with Cheats | Close Game Hang Fix | HSgod FPS presets |
 | --- | --- | --- | --- | --- | --- |
-| **01.002.002** | [18 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.15.zip) |
-| **01.002.001** | [21 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.1/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-Close-Game-Hang-Fix.zip) | [6 presets](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.3.0/GTA-VI-HSgod-FPS-Unlocker-v1.15.zip) |
+| **01.002.002** | [32 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.21.zip) |
+| **01.002.001** | [34 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Autosave XML (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-Close-Game-Hang-Fix.zip) | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.4.0/GTA-VI-HSgod-FPS-Unlocker-v1.21.zip) |
 
-The **Close Game**, **Weather fix**, and **Uncensored** entries are available for **01.002.001** only. The existing camera, visual and FPS entries shared by both builds use the same addresses and values. Their 01.002.002 XML passed structural validation. In-game results for those entries remain unverified.
+The standalone **Close Game error fix** and the **Weather fix** entry are available for **01.002.001** only. Both versions include ZiZc3’s **Uncensored** patch for Australian and New Zealand story-mode copies. The original instructions and surrounding bytes match on **01.002.002**. Its in-game effect on that version is unverified.
 
 ## Install
 
@@ -44,7 +44,7 @@ The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening i
 
 ## All Patches collection
 
-Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with Cheats v0.3**. The 18 entries for **01.002.002** appear in the same order on **01.002.001**, which adds the Close Game and Weather fixes and the Uncensored patch for a total of 21. [Download the ZIP for your version](#downloads).
+Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with Cheats v0.3**. The 32 entries for **01.002.002** appear in the same order on **01.002.001**, which adds the standalone Close Game error fix and Weather fix for a total of 34. [Download the ZIP for your version](#downloads).
 
 | Patch | In-game effect | Author |
 | --- | --- | --- |
@@ -58,35 +58,45 @@ Both bundles open with **In-game FPS counter v0.7** and **Mission AutoSaves with
 | **Weather fix** (01.002.001 only) | Brings back rain, storms, hurricanes, fog and the four seasons when the game gets stuck on clear skies. | idarius, ZiZc3 |
 | **No clothing** | Hold **D-pad Down**, then press **R3** to toggle clothing for Jason or Lucia. Repeat to switch back. | ZiZc3 |
 | **Mandy replaces Lucia** | Changes Lucia’s character model and outfit to Mandy’s. Use a new game for this mod, as recommended in ZiZc3’s README. | ZiZc3 |
-| **Uncensored** (01.002.001 only) | Restores cut story-mode content on Australian and New Zealand copies. Restored items have no inventory icons. | [ZiZc3](https://github.com/ZiZc3/VI-Patch) |
+| **Uncensored** | Restores cut story-mode content on Australian and New Zealand copies. Restored items have no inventory icons. | [ZiZc3](https://github.com/ZiZc3/VI-Patch) |
 | **No lens flare** | Removes lens flares from the sun and lights. | ZiZc3 |
 | **1080p** | Renders the game at 1080p instead of 1440p. | ZiZc3, HSgod |
 | **60 FPS** | Targets 60 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | Criminal |
 | **40 FPS** | Targets 40 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | ZiZc3, Criminal, HSgod |
-| **HSgod v1.15 FPS presets** (6 entries) | Choose from three presets for PS5 / Slim and three for PS5 Pro. [Compare all six presets](#hsgod-v115-fps-presets) | HSgod (graphics), local XML conversion |
+| **HSgod v1.21 FPS presets and graphics options** | Choose one of nine presets. Ten optional settings adjust shadows, reflections, volumetrics, BVH, motion blur, upscaling and draw distance. [Preset list and selection guide](#hsgod-v121-fps-presets) | HSgod and EizoVoid |
 
-The camera, character and visual mods come from [@ZiZc3’s VI-Patch](https://github.com/ZiZc3/VI-Patch). The six XML presets are based on [@HSgod’s GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6).
+The camera, character and visual mods come from [@ZiZc3’s VI-Patch](https://github.com/ZiZc3/VI-Patch). The v1.21 graphics presets are based on [@HSgod’s GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6).
 
 ## 40 FPS and 60 FPS
 
 The full collection also includes **60 FPS** (Criminal) and **40 FPS** (ZiZc3, Criminal and HSgod). Choose one frame-rate option per launch. These two entries require a 120 Hz screen and forced 120 Hz output in PS Patch System.
 
-## HSgod v1.15 FPS presets
+## HSgod v1.21 FPS presets
 
-These six presets are XML conversions of **HSgod’s GTA VI FPS Unlocker v1.15**. HSgod wrote the original graphics patches. [@HSgod](https://github.com/HSgod) · [GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6)
+Choose **one FPS preset** for your model and leave the separate **1080p**, **40 FPS**, and **60 FPS** overrides off. Each preset includes HSgod’s Close Game fix and frame-timing correction. FPS is a target and varies with the scene. [HSgod’s v1.21 release](https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/tag/v1.21)
 
-Choose **one** preset for each launch. PS Patch System applies the selected settings at startup, so you can leave the standalone FPS unlocker ELF unloaded. The FPS values are targets. Actual frame rate varies with the scene.
+| Console | Preset in Patch Manager order | FPS target | Internal resolution | Game output |
+| --- | --- | ---: | --- | --- |
+| PS5 Fat / Slim | EizoVoid 768×432 | 60 | 768×432 | 1080p |
+| PS5 Fat / Slim | Balanced | 60 | 1920×1080 | Stock 4K |
+| PS5 Fat / Slim | Balanced (1080p output) | 60 | 960×540 | 1080p |
+| PS5 Fat / Slim | Active 120 Hz | 40 | 2112×1188 | Stock 4K |
+| PS5 Fat / Slim | 60 Hz TV | 30 | 1920×1080 | Stock 4K |
+| PS5 Fat / Slim | 1440p monitor | 60 | Stock scale | 1440p |
+| PS5 Pro | Balanced | 60 | 2112×1188 | Stock 4K |
+| PS5 Pro | Active 120 Hz | 40 | 2304×1296 | Stock 4K |
+| PS5 Pro | Half-res RT | 60 | 1920×1080 | Stock 4K |
 
-| Console | Preset | FPS target | Internal scale | Display and output |
-| --- | --- | ---: | ---: | --- |
-| PS5 / Slim | Balanced | 60 | 50% | 60 Hz, stock output |
-| PS5 / Slim | 120 Hz display | 40 | 55% | 120 Hz, stock output |
-| PS5 / Slim | 1440p monitor | 60 | Stock | 60 Hz, 1440p output |
-| PS5 Pro | Balanced | 60 | 55% | 60 Hz, stock output |
-| PS5 Pro | 120 Hz display | 40 | 60% | 120 Hz, stock output |
-| PS5 Pro | Performance, half-res RT | 60 | 50% | 60 Hz, stock output with half-resolution ray-traced reflections |
+The **40 FPS presets require an active 120 Hz output signal**. On a 60 Hz screen, choose a 60 Hz preset. Automatic HDMI negotiation and fallback, background monitoring, and the experimental above-stock render-heap modes are features of HSgod’s ELF. [Upstream settings](https://github.com/HSgod/ps5-fpsunlocker-gta6/blob/v1.21/SETTINGS.md)
 
-**For 40 FPS**, use a 120 Hz display and enable 120 Hz output in PS Patch System. Both 40 FPS presets depend on an active 120 Hz signal. The **1440p monitor** and **half-res RT** presets use features marked experimental by HSgod. [FPS unlocker v1.15 release notes](https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/tag/v1.15)
+**Optional graphics settings**
+
+- **Shadows** — choose one level or leave all three off. Level 2 adds fast soft shadows. Level 3 also disables dynamic and distant ray-traced shadows.
+- **Draw distance** — choose 75% or 80%, or leave both off for stock draw distance.
+- **Low reflections**, **Low volumetrics**, **Low BVH quality**, and **Motion blur off** can be selected independently.
+- **TAA2U upscaler** is an optional PS5 Pro setting.
+
+EizoVoid converted HSgod’s graphics patches to XML and added the **768×432** and **Balanced (1080p output)** Fat / Slim presets. Both custom presets target a 1920×1080 game output buffer. The former renders fewer internal pixels for more performance headroom. The 768×432 preset has been tried in gameplay on **01.002.002**. Its patch sites were checked against the **01.002.001** executable.
 
 ## Credits
 

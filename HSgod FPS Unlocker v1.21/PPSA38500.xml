@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <TitleID>
+    <ID>PPSA38500</ID>
+  </TitleID>
+  <Metadata Title="Grand Theft Auto VI" Name="EizoVoid | PS5 Fat / Slim | 60 FPS target | 768x432 internal to 1080p" Note="Custom visual-only middle setting for game 01.002.001, using HSgod v1.21 FPS and graphics patches. 768x432 internal, 1920x1080 output at 60 Hz. Choose one FPS preset. Includes the Close Game fix. FPS varies by scene." Author="EizoVoid" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x04373DB4" Value="B88007000090" />
+      <Line Type="bytes" Address="0x04373DC9" Value="B83804000090" />
+      <Line Type="bytes" Address="0x04373DD7" Value="B93804000090" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B824EBCC3E898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B824EBCC3EC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Fat / Slim | 60 FPS | Balanced" Note="Choose one preset. Includes the HSgod Close Game fix. 1920x1080 internal at 50% of 4K output. Uses 60 Hz output." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B89607003F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B89607003FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Fat / Slim | 60 FPS | Balanced (1080p output)" Note="EizoVoid preset using HSgod v1.21. Targets 60 FPS at 60 Hz. Renders at 960x540 (50%) and upscales to a 1920x1080 game output buffer. Includes HSgod’s Close Game fix. Choose one FPS preset." Author="EizoVoid" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x04373DB4" Value="B88007000090" />
+      <Line Type="bytes" Address="0x04373DC9" Value="B83804000090" />
+      <Line Type="bytes" Address="0x04373DD7" Value="B93804000090" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B82C0F003F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B82C0F003FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Fat / Slim | 40 FPS | Active 120 Hz" Note="Choose one preset. Includes the HSgod Close Game fix. 2112x1188 internal at 55% of 4K output. Requires an active 120 Hz output signal before play. On a 60 Hz screen choose a 60 Hz preset." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B82800000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B8280000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B863D40C3F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B863D40C3FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+      <Line Type="bytes" Address="0x048A326E" Value="78" />
+      <Line Type="bytes" Address="0x048A3288" Value="79" />
+      <Line Type="bytes" Address="0x0891C81E" Value="78" />
+      <Line Type="bytes" Address="0x0891C838" Value="79" />
+      <Line Type="bytes" Address="0x0892228C" Value="78" />
+      <Line Type="bytes" Address="0x089222A7" Value="79" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Fat / Slim | 30 FPS | 60 Hz TV" Note="Choose one preset. Includes the HSgod Close Game fix. 1920x1080 internal at 50% of 4K output. Uses 60 Hz output." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B81E00000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B81E0000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B89607003F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B89607003FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Fat / Slim | 60 FPS | 1440p monitor" Note="Choose one preset. Includes the HSgod Close Game fix. Stock internal scale at 1440p output. Uses 60 Hz output." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x04373DB4" Value="B8000A000090" />
+      <Line Type="bytes" Address="0x04373DC9" Value="B8A005000090" />
+      <Line Type="bytes" Address="0x04373DD7" Value="B9A005000090" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Pro | 60 FPS | Balanced" Note="Choose one preset. Includes the HSgod Close Game fix. 2112x1188 internal at 55% of 4K output. Uses 60 Hz output." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B863D40C3F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B863D40C3FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Pro | 40 FPS | Active 120 Hz" Note="Choose one preset. Includes the HSgod Close Game fix. 2304x1296 internal at 60% of 4K output. Requires an active 120 Hz output signal before play. On a 60 Hz screen choose a 60 Hz preset." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B82800000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B8280000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B82FA1193F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B82FA1193FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+      <Line Type="bytes" Address="0x048A326E" Value="78" />
+      <Line Type="bytes" Address="0x048A3288" Value="79" />
+      <Line Type="bytes" Address="0x0891C81E" Value="78" />
+      <Line Type="bytes" Address="0x0891C838" Value="79" />
+      <Line Type="bytes" Address="0x0892228C" Value="78" />
+      <Line Type="bytes" Address="0x089222A7" Value="79" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Pro | 60 FPS | Half-res RT" Note="Choose one preset. Includes the HSgod Close Game fix. 1920x1080 internal at 50% of 4K output. Uses 60 Hz output. PS5 Pro experimental half-resolution RT reflections." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373E51" Value="B83C00000090" />
+      <Line Type="bytes" Address="0x044D2BE1" Value="B83C0000006690" />
+      <Line Type="bytes" Address="0x04373ECD" Value="B8B80B000090" />
+      <Line Type="bytes" Address="0x045EC831" Value="9090909090909090" />
+      <Line Type="bytes" Address="0x0AFAB49C" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x0AFAB4A0" Value="3EC3AE39" />
+      <Line Type="bytes" Address="0x066EADC0" Value="B89607003F898790000000898794000000C3" />
+      <Line Type="bytes" Address="0x066E6BC5" Value="B89607003FC5F96EC0EB37" />
+      <Line Type="bytes" Address="0x069742C0" Value="31DBE949040000" />
+      <Line Type="bytes" Address="0x06726444" Value="31C990" />
+      <Line Type="bytes" Address="0x066FEE1F" Value="4531FF90" />
+      <Line Type="bytes" Address="0x0670E948" Value="31FF90909090" />
+      <Line Type="bytes" Address="0x02D98C33" Value="31FF90909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | PS5 Pro | TAA2U upscaler" Note="Experimental. Uses TAA2U on PS5 Pro." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x02EFC2C9" Value="909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Shadows | Level 1" Note="Choose one shadow level. Uses a 1280 directional shadow map." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04374417" Value="B80100000090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Shadows | Level 2" Note="Level 1 plus fast soft shadows. Choose one shadow level." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04374417" Value="B80100000090" />
+      <Line Type="bytes" Address="0x04374350" Value="31C090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Shadows | Level 3" Note="Level 2 plus disabled dynamic and LOD ray-traced shadows. Choose one shadow level." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04374417" Value="B80100000090" />
+      <Line Type="bytes" Address="0x04374350" Value="31C090909090" />
+      <Line Type="bytes" Address="0x045BC678" Value="B10090909090" />
+      <Line Type="bytes" Address="0x0332E07D" Value="B10090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Low reflections" Note="Uses a 128-pixel environment reflection map." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373F11" Value="39C09090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Low volumetrics" Note="Lowers volumetric cloud and fog raymarch and lighting quality." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x043741B9" Value="31C090909090" />
+      <Line Type="bytes" Address="0x043741C5" Value="31C090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Low BVH quality" Note="Lowers ray-tracing acceleration structure quality." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x0437444F" Value="31C090909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Motion blur off" Note="Disables motion blur." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04467792" Value="30C090909090" />
+      <Line Type="bytes" Address="0x068BBF36" Value="30C090909090" />
+      <Line Type="bytes" Address="0x0CA2C3EC" Value="00" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Draw distance | 75%" Note="Choose one draw-distance setting." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373F47" Value="B80000403FC5F96EC08905B229820990" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="HSgod v1.21 | Draw distance | 80%" Note="Choose one draw-distance setting." Author="HSgod (original patches), EizoVoid (XML conversion)" PatchVer="1.21" AppVer="01.002.001" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x04373F47" Value="B8CDCC4C3FC5F96EC08905B229820990" />
+    </PatchList>
+  </Metadata>
+</Patch>
