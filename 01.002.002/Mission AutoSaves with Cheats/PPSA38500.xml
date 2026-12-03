@@ -3,10 +3,14 @@
   <TitleID>
     <ID>PPSA38500</ID>
   </TitleID>
-  <Metadata Title="Grand Theft Auto VI" Name="Keep cheatsactive off when entering cheat codes. lets u AutoSave mission" Note="Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot." Author="EizoVoid" PatchVer="0.3" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+  <Metadata Title="Grand Theft Auto VI" Name="Story Missions with Cheats (All-in-One)" Note="Keeps mission autosaves and map markers available with cheats, allows in-mission cheat input where supported, and suppresses the local cheat-active stat and a session flag. Use in place of the four separate cheat-session patches." Author="EizoVoid" PatchVer="0.5" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
     <PatchList>
       <Line Type="bytes" Address="0x06f8e34f" Value="488B038B3831C081FF0DA1AE2774086A015EE88AC2300089C1488B43084889084C89F7" />
       <Line Type="bytes" Address="0x06f8e3af" Value="488B038B3881FF0DA1AE2774086A015EE8AC1647FB4C89F7EBA990" />
+      <Line Type="bytes" Address="0x071CEC22" Value="488D35771557058B0889CAC1EA058B3C9683780800740A83F916740B0FABCFEB030FB3CF893C969090909090909090" />
+      <Line Type="bytes" Address="0x070BFD1B" Value="90909090909090909090909090" />
+      <Line Type="bytes" Address="0x0715B6F0" Value="554889E5415653837F10004889FB784B488D3D09B89507E844592AF94C8B35F515F9064D85F67423488B038B184D8DB6D0010000418B0639D874100C0839D8740A31FFE8483497FC41891E488D3DCEB795075B415E5DE9B5582AF9488B0348B90D9256AC74B107F3488908EBA3CCCCCC" />
+      <Line Type="bytes" Address="0x071D3BD1" Value="00" />
     </PatchList>
   </Metadata>
 </Patch>
