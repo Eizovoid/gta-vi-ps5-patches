@@ -26,10 +26,6 @@ The standalone **Close Game error fix** is available for **01.002.001**. Both ve
 
 The compact counter starts visible at the bottom of the screen. **Hold R1 and click R3** (press the right stick) to hide FPS, CPU and GPU together. Release R3 and click it again while holding R1 to show the panel. You can toggle it throughout gameplay.
 
-**FPS** shows the game’s frame-update rate. **CPU** and **GPU** show frame times in milliseconds. Enable one counter entry in Patch Manager and relaunch GTA VI once after switching from an older counter. The counter can run alongside one FPS preset.
-
-The R1 + R3 counter was tested in gameplay on **01.002.002**. The controller mapping and HUD routines match on **01.002.001**. In-game testing on that version is pending.
-
 <a id="mission-autosaves-with-cheats"></a>
 
 ## Story Missions with Cheats
