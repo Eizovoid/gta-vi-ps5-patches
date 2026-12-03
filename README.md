@@ -51,8 +51,6 @@ To unlock all 61 controller cheat codes early on a selected story save, use [GTA
 
 Enable **Close Game error fix** if GTA VI plays normally but hangs on the PS menu’s **Close Game** command after loading story progress. In the **01.002.001** test on PS5 firmware **13.60**, the console waited about 39 seconds before reporting `CE-108255-1`.
 
-The patch changes how GTA opens its disposable `SAVEDATA00` test slot. Opening it read-only lets the game finish the check without leaving a temporary write pending. In the console test, GTA loaded an existing manual save and closed normally from the controller. The manual save’s checksum matched before and after the test.
-
 ## All Patches collection
 
 The full collection has **39 entries for 01.002.002** and **40 for 01.002.001**, which also includes the standalone Close Game fix. The HSgod FPS presets and graphics options are the last 19 entries in each bundle.
