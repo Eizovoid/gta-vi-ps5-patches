@@ -159,7 +159,7 @@
       <Line Type="bytes" Address="0x068b7559" Value="c5f8c6057ef67d034c" />
     </PatchList>
   </Metadata>
-  <Metadata Title="Grand Theft Auto VI" Name="No Camera Shake" Note="Removes the camera shake when shooting, from explosions and while driving fast. Controller vibration stays." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.001" AppElf="eboot.bin">
+  <Metadata Title="Grand Theft Auto VI" Name="No Camera Shake" Note="Removes the camera shake when shooting, from explosions and while driving fast. Controller vibration stays." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x012c6c40" Value="c3909090" />
       <Line Type="bytes" Address="0x04a7bfa1" Value="e9f105000090" />
