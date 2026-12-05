@@ -10,8 +10,8 @@ Choose **one ZIP for your installed GTA VI game version**. Extract the file name
 
 | GTA VI version | All patches | In-game FPS counter | Story Missions with Cheats | Close Game Hang Fix | Cheat replacements | HSgod FPS presets |
 | --- | --- | --- | --- | --- | --- | --- |
-| **01.002.002** | [39 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Story fixes (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [Never Die + All Weapons](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-Cheat-Replacements.zip) | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.21.zip) |
-| **01.002.001** | [40 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Story fixes (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-Close-Game-Hang-Fix.zip) | [Never Die + All Weapons](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-01.002.001-Cheat-Replacements.zip) | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.5.0/GTA-VI-HSgod-FPS-Unlocker-v1.21.zip) |
+| **01.002.002** | [47 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.002-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.002-In-game-FPS-Counter.zip) | [Story fixes (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.002-Mission-AutoSaves-with-Cheats.zip) | — | [Cheat replacements](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.002-Cheat-Replacements.zip) | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.002-HSgod-FPS-Unlocker-v1.21.zip) |
+| **01.002.001** | [48 entries](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-All-Patches.zip) | [FPS counter (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.001-In-game-FPS-Counter.zip) | [Story fixes (ZIP)](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.001-Mission-AutoSaves-with-Cheats.zip) | [1 fix](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-Close-Game-Hang-Fix.zip) | [Cheat replacements](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-01.002.001-Cheat-Replacements.zip) | [9 presets + 10 options](https://github.com/Eizovoid/gta-vi-ps5-patches/releases/download/v1.6.0/GTA-VI-HSgod-FPS-Unlocker-v1.21.zip) |
 
 The standalone **Close Game error fix** is available for **01.002.001**. Both versions include the two weather options and ZiZc3’s **Uncensored** patch for Australian and New Zealand story-mode copies.
 
@@ -34,18 +34,20 @@ Enable **Story Missions with Cheats (All-in-One) v0.5** to keep mission autosave
 
 ## Cheat replacements
 
-Download **Never Die + All Weapons** for your game version. The ZIP contains one `PPSA38500.xml` with two Patch Manager entries. Enable either cheat or both.
+Download **Cheat replacements** for your game version. The ZIP contains one PPSA38500.xml with separate Patch Manager entries. In 01.002.002, choose only one of the two Never Die entries because their gameplay edits overlap.
 
 Open the in-game phone, hold **L1 + R1**, and enter the directions on the D-pad.
 
 | Patch | Button sequence | Effect |
 | --- | --- | --- |
-| **Never Die v0.2.2** | ↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓ | Replaces **No Fall Damage** with player damage protection. Enter it again to turn it off. Activating another cheat that shares its slot can turn it off too. |
+| **Never Die (No Fall Damage, toggle)** | ↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓ | Enter again to turn off. Uses the shared cheat slot. |
+| **Never Die (Body Armor, non-toggle)** | ↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓ | Replaces the Body Armor popup name. It refills max armor and activates protection. Re-enter to refill armor and keep protection on. Works with other shared-slot toggles. |
 | **All Weapons v0.8** | → ↑ ← ↑ → ↑ ← ↑ ↑ | Replaces **Hauners H-AT**. Fills empty weapon-wheel slots, adds the remaining weapons to the personal vehicle trunk, and refills ammo. Re-enter it to restore missing weapons while keeping equipped choices and existing attachments. Brass knuckles fill **Melee**. The regular bat goes in the trunk. |
 
-The original bytes at all 31 write locations for these three patches match in both executables. Gameplay verification on **01.002.001** is pending.
+Both Never Die options and All Weapons are included for both game versions. The seven Body Armor patch sites were checked against the 01.002.001 and 01.002.002 executables.
 
 To unlock all 61 controller cheat codes early on a selected story save, use [GTA VI 61 CheatCodes Unlocker](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker).
+
 
 ## Close Game error fix · 01.002.001 only
 
@@ -53,13 +55,14 @@ Enable **Close Game error fix** if GTA VI plays normally but hangs on the PS men
 
 ## All Patches collection
 
-The full collection has **39 entries for 01.002.002** and **40 for 01.002.001**, which also includes the standalone Close Game fix. The HSgod FPS presets and graphics options are the last 19 entries in each bundle.
+The full collection has **48 entries for 01.002.001** and **47 for 01.002.002**. The 01.002.001 collection includes the Close Game fix. Both collections contain the Body Armor Never Die option. Both bundles include the seven new ZiZc3 camera, gore, dismemberment and ultrawide patches. The 19 HSgod presets and graphics options remain at the end.
 
 | Patch | In-game effect | Author |
 | --- | --- | --- |
 | **In-game FPS counter (R1 + R3 to show or hide)** | Hold **R1** and click **R3** to show or hide the frame rate and CPU/GPU frame times. [Counter details](#in-game-fps-counter) | EizoVoid |
 | **Story Missions with Cheats v0.5** | Keeps mission autosaves and follow-up markers available and enables supported in-mission cheat input. [Story fixes](#story-missions-with-cheats) | EizoVoid |
-| **Never Die** | Toggles damage protection using the original No Fall Damage code. [Button sequence](#cheat-replacements) | EizoVoid |
+| **Never Die (No Fall Damage, toggle)** | Toggles damage protection. Select only one Never Die option. [Button sequence](#cheat-replacements) | EizoVoid |
+| **Never Die (Body Armor, non-toggle)** | Body Armor refills armor and turns Never Die on without using the shared cheat slot. [Button sequence](#cheat-replacements) | EizoVoid |
 | **All Weapons** | Refills the weapon wheel and personal vehicle trunk using the original H-AT code. [Button sequence](#cheat-replacements) | EizoVoid |
 | **Close Game error fix** (01.002.001 only) | Fixes the hang when closing GTA VI from the PS menu after loading story progress. | EizoVoid |
 | **First person** | While on foot, press **R3 + D-pad Right** to switch between first- and third-person views. | ZiZc3 |
@@ -75,12 +78,17 @@ The full collection has **39 entries for 01.002.002** and **40 for 01.002.001**,
 | **No Bloom** | Removes the glow around bright lights. Can be used with No lens flare. | ZiZc3 |
 | **No Motion Blur** | Disables motion blur. | ZiZc3 |
 | **No Dark Edges** | Removes dark shading around the screen edges. Can be used with No Vignette. | OverkillLabs3 |
+| **Gyro aim** | Hold **L2** and move the controller to aim. | ZiZc3 |
+| **Gore dead bodies** | Dead bodies can lose limbs and heads when shot. | ZiZc3 |
+| **Dismemberment 25%, 50% or 100%** | Sets the chance of severing a limb or head. Choose one level. | ZiZc3 |
+| **Ultrawide 21:9 or 32:9** | Aspect ratio for ultrawide displays. Choose one ratio. | ZiZc3, Kemerd (VIctory) |
 | **1080p** | Renders the game at 1080p instead of 1440p. | ZiZc3, HSgod |
 | **60 FPS** | Targets 60 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | Criminal |
 | **40 FPS** | Targets 40 FPS on a 120 Hz display. [Setup](#40-fps-and-60-fps) | ZiZc3, Criminal, HSgod |
 | **HSgod v1.21 FPS presets and graphics options** | Choose one of nine presets. Ten optional settings adjust shadows, reflections, volumetrics, BVH, motion blur, upscaling and draw distance. [Preset list and selection guide](#hsgod-v121-fps-presets) | HSgod and EizoVoid |
 
 The camera, character and visual mods come from [@ZiZc3’s VI-Patch](https://github.com/ZiZc3/VI-Patch). The v1.21 graphics presets are based on [@HSgod’s GTA VI FPS Unlocker](https://github.com/HSgod/ps5-fpsunlocker-gta6).
+
 
 ## 40 FPS and 60 FPS
 
@@ -115,7 +123,7 @@ EizoVoid converted HSgod’s graphics patches to XML and added the **768×432** 
 
 ## Credits
 
-- **EizoVoid** maintains this collection and created the in-game FPS counter patch, Story Missions with Cheats, Never Die, All Weapons and the Close Game fix. [GitHub](https://github.com/Eizovoid)
+- **EizoVoid** maintains this collection and created the in-game FPS counter patch, Story Missions with Cheats, both Never Die options, All Weapons and the Close Game fix. [GitHub](https://github.com/Eizovoid)
 - **Camera, visual, weather, and character mods** by [@ZiZc3](https://github.com/ZiZc3) · [VI-Patch](https://github.com/ZiZc3/VI-Patch)
 - **No Dark Edges** by OverkillLabs3. **Weather fix v3.3** by ZiZc3, TaPiOn- and idarius.
 - **Standalone frame-rate entries** are credited to Criminal (60 FPS) and ZiZc3, Criminal and HSgod (40 FPS).

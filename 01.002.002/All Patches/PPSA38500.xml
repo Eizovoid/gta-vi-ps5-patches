@@ -21,7 +21,7 @@
       <Line Type="bytes" Address="0x071D3BD1" Value="00" />
     </PatchList>
   </Metadata>
-  <Metadata Title="Grand Theft Auto VI" Name="No Fall Damage code toggles invincibility" Note="Never Die. Enter the No Fall Damage phone code once to enable player damage protection and again to turn it off. The popup and cheat list use the game's text cache for the new name. Other shared-slot cheats can turn protection off." Author="EizoVoid" PatchVer="0.2.2" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+  <Metadata Title="Grand Theft Auto VI" Name="Never Die (No Fall Damage, toggle)" Note="Toggle option. Enter the No Fall Damage phone code once to enable damage protection and again to turn it off. Enable only one Never Die option at a time. Body Armor + Never Die is included for both game versions." Author="EizoVoid" PatchVer="0.2.2" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
     <PatchList>
       <Line Type="bytes" Address="0x031321A6" Value="0F8439010000" />
       <Line Type="bytes" Address="0x031321B8" Value="750431C0EB11" />
@@ -29,6 +29,17 @@
       <Line Type="bytes" Address="0x03132272" Value="89DFE8773485FD4889C1E31E488B4970E318F681B900000002740F488B4970E309F681D800000008754989DFE82D042FFDF6401002753CF64014037536488B0DFA99FA0AE3293B999C000000752189DFE889B835FD4889C1E315488B8910010000E30C81B95C010000000000807404B001EB0231C05B415E5DC3" />
       <Line Type="bytes" Address="0x07087C20" Value="554889E55350837F10004889FB7910488B0348B935660B6CFA32C01A488908488D3DCAF2A207E8059437F9488B038038007549488B0D56400507E3408BB99C0000008B50108B580883FB0A750885D275040FBAEA1F8955F4E8D35E40F94889C7E85B2153FC4885C0741283FB12770D8D0C5B8B55F4899488E4000000488D3D6DF2A2074883C4085B5DE9529337F9" />
       <Line Type="bytes" Address="0x0427B2D8" Value="4885F60F8449FBFFFF817F28EE6C3F5C0F8498000000817F28BCA3CB4C0F848B0000008A0641B4FF84C074654989F53C7E418A4501740949FFC584C075F1EB5184C0744D3C3072EF3C3977EB458A55024584D274E2448D60CFB3014180FA7E746D410FB64D034989F780F97E0F84FA0D00004180FA65750F84C9740B41807D047E0F84FF0D0000488BBD30FFFFFFEBA790488B47184885C0740F83B89800000000740631C031DBEB2AE935010000488D75A048B84E6576657220446948890666C7460865008A472FE921010000" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Body Armor + Never Die" Note="Non-toggle option. Enter the Body Armor code to refill armor and activate Never Die. Enter it again to refill armor and keep protection on. It bypasses the shared cheat slot, so it can be used with other shared-slot toggle cheats. Only enable one Never Die option at a time." Author="EizoVoid" PatchVer="0.1.1" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
+    <PatchList>
+      <Line Type="bytes" Address="0x020644BD" Value="4D85C97436418A0984C9742B4883C758880F415241BA0100000048FFC74183FA2F740F438A041184C07407880741FFC2EBE8415A4889F8C60000C3C60000817F400928FEC57547807F44017541817F48CE4433DF7538837F4C007532488B0D9077070CE329508BB99C000000E8229642FE4885C074174889C7E8A55855014885C0740AC7805C0100000000008058C3" />
+      <Line Type="bytes" Address="0x031321A6" Value="0F8439010000" />
+      <Line Type="bytes" Address="0x031321B8" Value="750431C0EB11" />
+      <Line Type="bytes" Address="0x03132270" Value="7573" />
+      <Line Type="bytes" Address="0x03132272" Value="89DFE8773485FD4889C1E31E488B4970E318F681B900000002740F488B4970E309F681D800000008754989DFE82D042FFDF6401002753CF64014037536488B0DFA99FA0AE3293B999C000000752189DFE889B835FD4889C1E315488B8910010000E30C81B95C010000000000807404B001EB0231C05B415E5DC3" />
+      <Line Type="bytes" Address="0x07087C20" Value="554889E553504889FB837F10007910488B0348B935660B6CFA32C01A488908488D3DCAF2A207E8059437F9488B1B803B00754D488B0D56400507E3448BB99C000000E8E95E40F94889C7E8712153FC4889C1E32C8B730883FE1277248D0476488DBC81E40000008B431083FE0A750F813F00000080740989C201D20F44C28907488D3D69F2A207595B5DE9519337F9" />
+      <Line Type="bytes" Address="0x0427B2D8" Value="4885F60F8449FBFFFF817F28CE4433DF0F84980000008A0641B4FF84C074724989F53C7E418A4501740949FFC584C075F1EB5E84C0745A3C3072EF3C3977EB458A55024584D274E2448D60CFB3014180FA7E747A410FB64D034989F780F97E0F84070E00004180FA65750F84C9740B41807D047E0F840C0E0000488BBD30FFFFFFEBA79090909090909090909090909090488B47184885C0740F83B89800000000740631C031DBEB2AE935010000488D75A048B84E6576657220446948890666C7460865008A472FE921010000" />
     </PatchList>
   </Metadata>
   <Metadata Title="Grand Theft Auto VI" Name="All Weapons (Wheel + Trunk) v0.8" Note="Open the phone, hold L1 + R1 and enter Right, Up, Left, Up, Right, Up, Left, Up, Up. All Weapons refills the wheel and personal vehicle trunk." Author="EizoVoid" PatchVer="0.8" AppVer="01.002.002" AppElf="eboot.bin" ImageBase="0x00400000">
@@ -126,7 +137,7 @@
       <Line Type="bytes" Address="0x00e7300e" Value="94ade917" />
     </PatchList>
   </Metadata>
-  <Metadata Title="Grand Theft Auto VI" Name="No Bloom" Note="Removes the bloom glow (bright lights, sun, sky). Works together with No lens flare (both on = no flares and no bloom). Uses Rockstar's own photo-mode BloomMin preset." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+  <Metadata Title="Grand Theft Auto VI" Name="No Bloom" Note="Removes the glow around bright lights, the sun and the sky. Turn on No lens flare too for a fully clean picture." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
     <PatchList>
       <Line Type="bytes" Address="0x0936bf00" Value="533d2c5e924b7405e8c33aa1fa0fb7157cb28204488b356db282044885f6743831c94839d173314889cb48c1e304813c1e0f58a145740548ffc1ebe6488b7c1e084885ff7412c5fa10051a0cf600beffffffffe8783aa1fa5bc3" />
       <Line Type="bytes" Address="0x00e727e9" Value="c5fa100577a34509e9f607000090909090909090909090" />
@@ -146,6 +157,54 @@
       <Line Type="bytes" Address="0x068b748f" Value="c5f8c60548f77d034c" />
       <Line Type="bytes" Address="0x068b754b" Value="c5fa10058df67d03" />
       <Line Type="bytes" Address="0x068b7559" Value="c5f8c6057ef67d034c" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Gyro aim" Note="Aim by moving your controller: hold L2 and turn the controller, the camera follows. Works in third person, first person and when aiming down sights." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936a600" Value="50488d0d28900f054839cb753d85c07539807dac007433488dbd60ffffff488d35dbc48505488b159420d8048b0dced785054989e34883e4f04883ec104c891c24e853000000488b24245883bbb005000000e9b27d4affb80ad7233c660f6ed031c0660f6ec80f2fc87606f30f5cc8eb030f28c831c00f2fd17205660f6ec0c3660f6ed80f2fc37608f30f5cca0f28c1c3f30f5cd10f28c2c3f30f1efa4c8b4750b8bd378635ff4618660f6ec04c89c0482b067807f3480f2ae0eb154989c183e00149d1e94909c1f3490f2ae1f30f58e4f30f59e0b86f12033b4c8906660f6ec00f2fe0760eb8cdcccc3d660f6ec00f2fc47709b8cdcccc3c660f6ee041b90ad7a33d31c041b80000804066410f6ed14531c9f30f1044071cf30f104c06080f2ec07a1a66410f6ed80f2fc3771041ba000080c066410f6eda0f2fd876030f28c1f30f5cc1f30f59c2f30f58c10f2ec07b0566410f6ec1f30f114406084883c0044883f80c75ac85c90f85c40100000fba2708720631c0894614c34885d2740e4883ba980f0000000f85a5010000f30f104608f30f105e0cb80000003ff30f105610ff461c0f28c80f28ebf30f107f28f30f10772cf30f59ebf30f59c8f30f58cd0f28eaf30f59eaf30f58cd660f6ee8f30f51c90f2fcd761cf30f59def30f59c7f30f595730f30f58c3f30f58c20f28f0f30f5ef131c0660f6ee88b461483f8" />
+      <Line Type="bytes" Address="0x0936a800" Value="057706ffc0894614c30f28c6440f28d54889f7e83ffeffff0f28f00f28c7e834fefffff3440f5cd6f3440f59d4f30f59e0440f2ed5440f28dc7a0d750b0f2ee57a060f84eb000000e88e1400004885c07504ff4724c331d2660f6ec2440f2ed07a02744af30f1000badb0f4940660f6ecaf3410f5cc20f2fc1760fbadb0fc940660f6ecaf30f5cc1eb1bbadb0f49c0660f6eca0f2fc8760dbadb0fc940660f6ecaf30f58c10f2ec07a04f30f110031d2660f6ec2410f2ec37a027474f30f1048e031d2f30f106004660f6ed20f2fd1f3410f58e3f30f1040e4760ebacdccccbf660f6ed20f2fca7709ba3333b3bf660f6eca31d2660f6ed20f2fc2760ebacdcccc3f660f6ed20f2fd07709ba3333b33f660f6ec20f2fe077120f2fcc770a0f2ee40f28c47b05eb080f28c1f30f114004ff4720c3" />
+      <Line Type="bytes" Address="0x0936bc00" Value="31c00f28e8660f6ed00f2fd17606f30f5cd1eb030f28d131c0660f6ed80f2fdd7606f30f5cddeb030f28dd31c0660f6ec00f2ec27a0d750b0f2ec37a060f84970000000f2fda76090f28e2f30f5ee3eb070f28e3f30f5ee20f28f4b816733ebdf30f59f4660f6ec0b84423233e66440f6ec0b82cbea7bef30f59c6660f6ef80f2fdaf3410f58c0f30f59c6f30f58c7f30f59c6f30f59c4f30f58c47610b8db0fc93f660f6ed0f30f5cd00f28c231c0660f6ed00f2fd17610b8db0f4940660f6ec8f30f5cc80f28c131c0660f6ec80f2fcd7607f30f5cc80f28c1c3488b054ecde401b9ffffffff31d24839c10f83d4000000a8070f85cc000000488b80300200004839c10f83bc000000a80f0f85b4000000488b08488d15bc3437014839d17509488d90702e0000eb19488d353f32370131d24839f10f858a000000488d90a02c000031c9f30f104834f3440f100a660f6ec1f30f5c4030e8a3feffffb8db0f4940f3440f5cc8660f6ec8440f2fc97610b8db0fc940660f6ec8f3440f5cc9eb1db8db0f49c0660f6ec8410f2fc9760eb8db0fc940660f6ec8f3440f58c931c0660f6ec8410f2fc97609f3410f5cc9440f28c9b80000803e660f6ec831c0410f2fc9480f46d04889d0c3" />
+      <Line Type="bytes" Address="0x08812402" Value="e9f981b5009090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Gore dead bodies" Note="Dead bodies can still lose limbs and the head when you shoot them." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0643702e" Value="ffffff7f" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Dismemberment 25%" Note="Every hit on a limb or the head has at least a 25% chance to cut it off, whole arms and legs too. Use only one Dismemberment patch." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936ab60" Value="488d64248050b80000803ec5f96ec8c5fa5fc158488da42480000000c5f057c9c5f82ec1e9518b18fc" />
+      <Line Type="bytes" Address="0x054f3bb8" Value="0f1f4000" />
+      <Line Type="bytes" Address="0x054f36d2" Value="e98974e703909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Dismemberment 50%" Note="Every hit on a limb or the head has at least a 50% chance to cut it off, whole arms and legs too. Use only one Dismemberment patch." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936ab60" Value="488d64248050b80000003fc5f96ec8c5fa5fc158488da42480000000c5f057c9c5f82ec1e9518b18fc" />
+      <Line Type="bytes" Address="0x054f3bb8" Value="0f1f4000" />
+      <Line Type="bytes" Address="0x054f36d2" Value="e98974e703909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Dismemberment 100%" Note="Every hit on a limb or the head cuts it off with one shot, whole arms and legs too. Use only one Dismemberment patch." Author="ZiZc3" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936ab60" Value="488d64248050b80000803fc5f96ec8c5fa5fc158488da42480000000c5f057c9c5f82ec1e9518b18fc" />
+      <Line Type="bytes" Address="0x054f3bb8" Value="0f1f4000" />
+      <Line Type="bytes" Address="0x054f36d2" Value="e98974e703909090" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Ultrawide 21:9" Note="For 21:9 ultrawide monitors: the game renders 21:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch." Author="ZiZc3, Kemerd (VIctory)" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936a220" Value="c5f97ec82d2301df3f3d2c1a09007709b855551540c5f96ec8c5fa118bdc060000e9fe1da0f8c5fa100dca188505c5f97ec82d2301df3f3d2c1a09007709b855551540c5f96ec8e9a800b1f7" />
+      <Line Type="bytes" Address="0x01d6c03c" Value="e9dfe15f070f1f00" />
+      <Line Type="bytes" Address="0x00e7a30c" Value="e935ff4e080f1f00" />
+    </PatchList>
+  </Metadata>
+  <Metadata Title="Grand Theft Auto VI" Name="Ultrawide 32:9" Note="For 32:9 ultrawide monitors: the game renders 32:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch." Author="ZiZc3, Kemerd (VIctory)" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
+    <PatchList>
+      <Line Type="bytes" Address="0x0936a220" Value="c5f97ec82d2301df3f3d2c1a09007709b8398e6340c5f96ec8c5fa118bdc060000e9fe1da0f8c5fa100dca188505c5f97ec82d2301df3f3d2c1a09007709b8398e6340c5f96ec8e9a800b1f7" />
+      <Line Type="bytes" Address="0x01d6c03c" Value="e9dfe15f070f1f00" />
+      <Line Type="bytes" Address="0x00e7a30c" Value="e935ff4e080f1f00" />
     </PatchList>
   </Metadata>
   <Metadata Title="Grand Theft Auto VI" Name="1080p" Note="Renders at 1080p instead of 1440p. Works on its own (30 FPS) or together with 60 FPS." Author="ZiZc3, HSgod" PatchVer="1.0" AppVer="01.002.002" AppElf="eboot.bin">
